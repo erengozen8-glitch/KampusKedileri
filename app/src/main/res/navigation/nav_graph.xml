@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/catListFragment">
+
+    <fragment
+        android:id="@+id/catListFragment"
+        android:name="com.ctis487.kampuskedileri.ui.CatListFragment"
+        android:label="@string/title_cat_list">
+        <action
+            android:id="@+id/action_catList_to_addCat"
+            app:destination="@id/addCatFragment" />
+        <action
+            android:id="@+id/action_catList_to_catDetail"
+            app:destination="@id/catDetailFragment" />
+        <action
+            android:id="@+id/action_catList_to_careGuide"
+            app:destination="@id/careGuideFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addCatFragment"
+        android:name="com.ctis487.kampuskedileri.ui.AddCatFragment"
+        android:label="@string/title_add_cat" />
+
+    <!-- Kullanım: navigate(R.id.action_catList_to_catDetail, bundleOf("catId" to cat.id)) -->
+    <fragment
+        android:id="@+id/catDetailFragment"
+        android:name="com.ctis487.kampuskedileri.ui.CatDetailFragment"
+        android:label="@string/title_cat_detail">
+        <argument
+            android:name="catId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/careGuideFragment"
+        android:name="com.ctis487.kampuskedileri.ui.CareGuideFragment"
+        android:label="@string/title_care_guide" />
+</navigation>

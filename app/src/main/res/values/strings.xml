@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Kampüs Kedileri</string>
+    <string name="title_cat_list">Kediler</string>
+    <string name="title_add_cat">Yeni kedi ekle</string>
+    <string name="title_cat_detail">Kedi detayı</string>
+    <string name="title_care_guide">Bakım rehberi</string>
+</resources>
