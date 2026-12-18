@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Fresh Water & Clean Bowls",
+    "category": "Nutrition",
+    "description": "Clean drinking water is even more critical than food for campus cats. Try to rinse and refill bowls once a day in summer and every two days in winter."
+  },
+  {
+    "id": 2,
+    "title": "Winter Warmth & Shelter",
+    "category": "Shelter",
+    "description": "In cold weather, cats may sleep under car hoods or near wheels for warmth. Lightly tapping the hood before starting your engine can save a life."
+  },
+  {
+    "id": 3,
+    "title": "Kitten Care",
+    "category": "Health",
+    "description": "Never give cow's milk to young kittens as it causes severe digestive issues. Use vet-approved kitten milk replacer or wet kitten food instead."
+  },
+  {
+    "id": 4,
+    "title": "Emergency Warning Signs",
+    "category": "Health",
+    "description": "If you notice heavy eye discharge, constant sneezing, lethargy, limping, or drooling, contact campus volunteers or the nearest veterinarian."
+  },
+  {
+    "id": 5,
+    "title": "Ear-Tipping & Neutering",
+    "category": "Info",
+    "description": "A small notched or flat tip on a cat's ear indicates that the cat has been neutered/spayed and vaccinated by volunteers or the municipality."
+  }
+]
