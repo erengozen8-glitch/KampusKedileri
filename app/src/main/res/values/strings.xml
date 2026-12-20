@@ -65,4 +65,9 @@
     <string name="debug_run_reminder">Mama hatırlatmasını şimdi çalıştır</string>
     <string name="debug_run_reset">Günlük sıfırlamayı şimdi çalıştır</string>
     <string name="debug_work_started">İş çalıştırıldı</string>
+
+    <!-- Bakım rehberi -->
+    <string name="guide_loading">Rehber yükleniyor…</string>
+    <string name="guide_error">Rehber yüklenemedi. İnternet bağlantını kontrol et.</string>
+    <string name="guide_retry">Tekrar dene</string>
 </resources>
