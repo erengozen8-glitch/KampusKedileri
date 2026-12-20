@@ -29,6 +29,10 @@ interface CatDao {
     @Query("SELECT COUNT(*) FROM cats")
     suspend fun count(): Int
 
+    /** Bugün henüz doyurulmamış kedi sayısı (hatırlatma bildirimi için). */
+    @Query("SELECT COUNT(*) FROM cats WHERE fedToday = 0")
+    suspend fun countNotFed(): Int
+
     /** Yeni kedi ekler, oluşan id'yi döndürür. */
     @Insert
     suspend fun insert(cat: Cat): Long

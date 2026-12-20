@@ -22,6 +22,8 @@ class CatRepository(
 
     suspend fun catCount(): Int = catDao.count()
 
+    suspend fun notFedCount(): Int = catDao.countNotFed()
+
     suspend fun addCat(cat: Cat): Long = catDao.insert(cat)
 
     suspend fun updateCat(cat: Cat) = catDao.update(cat)

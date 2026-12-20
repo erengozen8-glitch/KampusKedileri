@@ -54,4 +54,15 @@
     <string name="sighting_deleted">Gözlem silindi</string>
     <string name="sighting_added">Gözlem eklendi</string>
     <string name="delete_sighting_desc">Gözlemi sil</string>
+
+    <!-- Arka plan işleri ve bildirim -->
+    <string name="channel_name">Mama hatırlatmaları</string>
+    <string name="channel_description">Bugün henüz doyurulmayan kediler için günlük hatırlatma</string>
+    <string name="reminder_title">Mama saati!</string>
+    <string name="reminder_text">Bugün henüz doyurulmayan kedi sayısı: %1$d</string>
+    <string name="reminder_all_fed">Bugün bütün kediler doyurulmuş, teşekkürler!</string>
+    <string name="debug_work_title">Arka plan işleri (test)</string>
+    <string name="debug_run_reminder">Mama hatırlatmasını şimdi çalıştır</string>
+    <string name="debug_run_reset">Günlük sıfırlamayı şimdi çalıştır</string>
+    <string name="debug_work_started">İş çalıştırıldı</string>
 </resources>

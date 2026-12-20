@@ -9,6 +9,7 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.core.content.ContextCompat
 import androidx.core.graphics.drawable.DrawableCompat
+import android.widget.Toast
 import androidx.core.os.bundleOf
 import androidx.core.view.isVisible
 import androidx.core.widget.doAfterTextChanged
@@ -24,6 +25,8 @@ import com.ctis487.kampuskedileri.CampusCatsApp
 import com.ctis487.kampuskedileri.R
 import com.ctis487.kampuskedileri.data.Cat
 import com.ctis487.kampuskedileri.databinding.FragmentCatListBinding
+import com.ctis487.kampuskedileri.worker.WorkScheduler
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.google.android.material.snackbar.Snackbar
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -81,6 +84,11 @@ class CatListFragment : Fragment() {
         binding.guideButton.setOnClickListener {
             findNavController().navigate(R.id.action_catList_to_careGuide)
         }
+        // Sunum/test: başlığa uzun basınca arka plan işlerini elle çalıştır.
+        binding.listTitle.setOnLongClickListener {
+            showWorkerTestDialog()
+            true
+        }
 
         observeCats()
     }
@@ -107,6 +115,24 @@ class CatListFragment : Fragment() {
         binding.emptyText.setText(
             if (searchQuery.value.isEmpty()) R.string.empty_list else R.string.empty_search
         )
+    }
+
+    private fun showWorkerTestDialog() {
+        val items = arrayOf(
+            getString(R.string.debug_run_reminder),
+            getString(R.string.debug_run_reset)
+        )
+        MaterialAlertDialogBuilder(requireContext())
+            .setTitle(R.string.debug_work_title)
+            .setItems(items) { _, which ->
+                if (which == 0) {
+                    WorkScheduler.runReminderNow(requireContext())
+                } else {
+                    WorkScheduler.runResetNow(requireContext())
+                }
+                Toast.makeText(requireContext(), R.string.debug_work_started, Toast.LENGTH_SHORT).show()
+            }
+            .show()
     }
 
     // ---------- Favori / silme ----------
