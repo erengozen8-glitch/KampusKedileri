@@ -6,4 +6,10 @@
     <color name="white">#FFFFFF</color>
     <color name="black">#000000</color>
     <color name="ic_launcher_background">#2E6F5E</color>
+    <color name="surface_bg">#FAF7F2</color>
+    <color name="placeholder_bg">#E3EEE9</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="success_green">#2E7D32</color>
+    <color name="swipe_favorite">#2E7D32</color>
+    <color name="swipe_delete">#C62828</color>
 </resources>

@@ -4,4 +4,36 @@
     <string name="title_add_cat">Yeni kedi ekle</string>
     <string name="title_cat_detail">Kedi detayı</string>
     <string name="title_care_guide">Bakım rehberi</string>
+
+    <!-- Kedi listesi -->
+    <string name="search_hint">Kedi ara (isim veya huy)</string>
+    <string name="add_cat">Kedi ekle</string>
+    <string name="care_guide_button">Rehber</string>
+    <string name="empty_list">Henüz kedi yok.\nSağ alttan ilk kediyi ekle!</string>
+    <string name="empty_search">Aramana uyan kedi bulunamadı.</string>
+    <string name="no_temperament">Huyu henüz yazılmamış</string>
+    <string name="last_seen_format">Son görüldüğü yer: %1$s</string>
+    <string name="fed_today">Bugün doyuruldu</string>
+    <string name="favorite_add">Favorilere ekle</string>
+    <string name="favorite_remove">Favorilerden çıkar</string>
+    <string name="cat_photo_desc">Kedi fotoğrafı</string>
+    <string name="cat_deleted">%1$s silindi</string>
+    <string name="undo">Geri al</string>
+    <string name="favorite_added">%1$s favorilere eklendi</string>
+    <string name="favorite_removed">%1$s favorilerden çıkarıldı</string>
+
+    <!-- Kedi ekleme -->
+    <string name="take_photo">Fotoğraf çek</string>
+    <string name="pick_photo">Galeriden seç</string>
+    <string name="hint_name">Kedinin adı</string>
+    <string name="hint_temperament">Huyu (oyuncu, uykucu, sevilmeyi sever...)</string>
+    <string name="hint_color">Rengi</string>
+    <string name="hint_location">Nerede gördün?</string>
+    <string name="save_cat">Kaydet</string>
+    <string name="name_required">Kedinin adını yaz</string>
+    <string name="cat_added">%1$s eklendi</string>
+    <string name="first_sighting_note">İlk kez görüldü</string>
+    <string name="camera_missing">Kamera uygulaması bulunamadı</string>
+    <string name="photo_error">Fotoğraf yüklenemedi</string>
+    <string name="navigate_back">Geri</string>
 </resources>
