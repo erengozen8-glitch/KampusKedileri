@@ -23,6 +23,7 @@ Kampüste görülen kedileri kaydeder: isim, huy, fotoğraf, günlük mama durum
 | `worker/` | Gece mama sıfırlama + hatırlatma Worker'ı | Eren |
 | `ui/` | Fragment'lar, adapter'lar (liste, ekleme, detay, günlük) | Nehir |
 | `network/` | Retrofit arayüzü, JSON model sınıfları, rehber ekranı verisi | Ceren |
+| `util/` | Yardımcılar: `MeowPlayer.play(context)` (kedi kaydedilince çağrılır) | Eren |
 
 Bir dosyayı başkasının paketinde değiştirmeden önce sahibine haber verin.
 
@@ -62,3 +63,6 @@ Bir dosyayı başkasının paketinde değiştirmeden önce sahibine haber verin.
 ## Tarihler
 - **20.12.2026 18:00:** Kendi hedefimiz, Moodle'a yükleme. **Resmi teslim 23:00** (geç teslim -20 puan).
 - Özellik dondurma: 19.12.2026 20:00.
+
+## Örnek veri
+Boş veritabanına ilk açılışta 4 örnek kedi ve 4 gözlem eklenir (`data/SeedData.kt`). Sunumdan önce istemezsek `SeedData.ENABLED = false`.
