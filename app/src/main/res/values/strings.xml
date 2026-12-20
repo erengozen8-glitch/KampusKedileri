@@ -36,4 +36,22 @@
     <string name="camera_missing">Kamera uygulaması bulunamadı</string>
     <string name="photo_error">Fotoğraf yüklenemedi</string>
     <string name="navigate_back">Geri</string>
+
+    <!-- Kedi detayı ve gözlem günlüğü -->
+    <string name="detail_color_format">Renk: %1$s</string>
+    <string name="fed_checkbox">Bugün mama verildi</string>
+    <string name="sighting_log_title">Gözlem günlüğü</string>
+    <string name="add_sighting">Gözlem ekle</string>
+    <string name="sighting_dialog_title">Yeni gözlem</string>
+    <string name="hint_sighting_note">Ne gördün? (örn. güneşlenirken uyuyordu)</string>
+    <string name="dialog_add">Ekle</string>
+    <string name="dialog_cancel">Vazgeç</string>
+    <string name="sighting_default_note">Görüldü</string>
+    <string name="sighting_empty">Henüz gözlem yok.\nBu kediyi bugün nerede gördün?</string>
+    <string name="today">Bugün</string>
+    <string name="yesterday">Dün</string>
+    <string name="sighting_location_format">Yer: %1$s</string>
+    <string name="sighting_deleted">Gözlem silindi</string>
+    <string name="sighting_added">Gözlem eklendi</string>
+    <string name="delete_sighting_desc">Gözlemi sil</string>
 </resources>

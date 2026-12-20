@@ -50,4 +50,7 @@ class CatRepository(
     }
 
     suspend fun deleteSighting(sighting: Sighting) = sightingDao.delete(sighting)
+
+    /** Silinen gözlemi aynı id ile geri koyar ("son görüldüğü yer" değişmez). */
+    suspend fun restoreSighting(sighting: Sighting) = sightingDao.insert(sighting)
 }
