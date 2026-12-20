@@ -25,7 +25,7 @@ class CampusCatsApp : Application() {
         super.onCreate()
         WorkScheduler.scheduleDaily(this)
         if (SeedData.ENABLED) {
-            applicationScope.launch { SeedData.seedIfEmpty(repository) }
+            applicationScope.launch { SeedData.seedIfEmpty(this@CampusCatsApp, repository) }
         }
     }
 }

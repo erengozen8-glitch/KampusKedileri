@@ -1,73 +1,93 @@
 <resources>
-    <string name="app_name">Kampüs Kedileri</string>
-    <string name="title_cat_list">Kediler</string>
-    <string name="title_add_cat">Yeni kedi ekle</string>
-    <string name="title_cat_detail">Kedi detayı</string>
-    <string name="title_care_guide">Bakım rehberi</string>
+    <string name="app_name">Campus Cats</string>
+    <string name="title_cat_list">Cats</string>
+    <string name="title_add_cat">Add new cat</string>
+    <string name="title_cat_detail">Cat details</string>
+    <string name="title_care_guide">Care guide</string>
 
-    <!-- Kedi listesi -->
-    <string name="search_hint">Kedi ara (isim veya huy)</string>
-    <string name="add_cat">Kedi ekle</string>
-    <string name="care_guide_button">Rehber</string>
-    <string name="empty_list">Henüz kedi yok.\nSağ alttan ilk kediyi ekle!</string>
-    <string name="empty_search">Aramana uyan kedi bulunamadı.</string>
-    <string name="no_temperament">Huyu henüz yazılmamış</string>
-    <string name="last_seen_format">Son görüldüğü yer: %1$s</string>
-    <string name="fed_today">Bugün doyuruldu</string>
-    <string name="favorite_add">Favorilere ekle</string>
-    <string name="favorite_remove">Favorilerden çıkar</string>
-    <string name="cat_photo_desc">Kedi fotoğrafı</string>
-    <string name="cat_deleted">%1$s silindi</string>
-    <string name="undo">Geri al</string>
-    <string name="favorite_added">%1$s favorilere eklendi</string>
-    <string name="favorite_removed">%1$s favorilerden çıkarıldı</string>
+    <!-- Cat list -->
+    <string name="search_hint">Search cats (name or temperament)</string>
+    <string name="add_cat">Add cat</string>
+    <string name="care_guide_button">Guide</string>
+    <string name="empty_list">No cats yet.\nAdd the first one with the button at the bottom right!</string>
+    <string name="empty_search">No cats match your search.</string>
+    <string name="no_temperament">Temperament not written yet</string>
+    <string name="last_seen_format">Last seen: %1$s</string>
+    <string name="fed_today">Fed today</string>
+    <string name="favorite_add">Add to favorites</string>
+    <string name="favorite_remove">Remove from favorites</string>
+    <string name="cat_photo_desc">Cat photo</string>
+    <string name="cat_deleted">%1$s deleted</string>
+    <string name="undo">Undo</string>
+    <string name="favorite_added">%1$s added to favorites</string>
+    <string name="favorite_removed">%1$s removed from favorites</string>
 
-    <!-- Kedi ekleme -->
-    <string name="take_photo">Fotoğraf çek</string>
-    <string name="pick_photo">Galeriden seç</string>
-    <string name="hint_name">Kedinin adı</string>
-    <string name="hint_temperament">Huyu (oyuncu, uykucu, sevilmeyi sever...)</string>
-    <string name="hint_color">Rengi</string>
-    <string name="hint_location">Nerede gördün?</string>
-    <string name="save_cat">Kaydet</string>
-    <string name="name_required">Kedinin adını yaz</string>
-    <string name="cat_added">%1$s eklendi</string>
-    <string name="first_sighting_note">İlk kez görüldü</string>
-    <string name="camera_missing">Kamera uygulaması bulunamadı</string>
-    <string name="photo_error">Fotoğraf yüklenemedi</string>
-    <string name="navigate_back">Geri</string>
+    <!-- Add cat -->
+    <string name="take_photo">Take photo</string>
+    <string name="pick_photo">Choose from gallery</string>
+    <string name="hint_name">Cat\'s name</string>
+    <string name="hint_temperament">Temperament (playful, sleepy, loves cuddles...)</string>
+    <string name="hint_color">Color</string>
+    <string name="hint_location">Where did you see it?</string>
+    <string name="save_cat">Save</string>
+    <string name="name_required">Enter the cat\'s name</string>
+    <string name="cat_added">%1$s added</string>
+    <string name="first_sighting_note">First sighting</string>
+    <string name="camera_missing">No camera app found</string>
+    <string name="photo_error">Could not load the photo</string>
+    <string name="navigate_back">Back</string>
 
-    <!-- Kedi detayı ve gözlem günlüğü -->
-    <string name="detail_color_format">Renk: %1$s</string>
-    <string name="fed_checkbox">Bugün mama verildi</string>
-    <string name="sighting_log_title">Gözlem günlüğü</string>
-    <string name="add_sighting">Gözlem ekle</string>
-    <string name="sighting_dialog_title">Yeni gözlem</string>
-    <string name="hint_sighting_note">Ne gördün? (örn. güneşlenirken uyuyordu)</string>
-    <string name="dialog_add">Ekle</string>
-    <string name="dialog_cancel">Vazgeç</string>
-    <string name="sighting_default_note">Görüldü</string>
-    <string name="sighting_empty">Henüz gözlem yok.\nBu kediyi bugün nerede gördün?</string>
-    <string name="today">Bugün</string>
-    <string name="yesterday">Dün</string>
-    <string name="sighting_location_format">Yer: %1$s</string>
-    <string name="sighting_deleted">Gözlem silindi</string>
-    <string name="sighting_added">Gözlem eklendi</string>
-    <string name="delete_sighting_desc">Gözlemi sil</string>
+    <!-- Cat details and sighting log -->
+    <string name="detail_color_format">Color: %1$s</string>
+    <string name="fed_checkbox">Fed today</string>
+    <string name="sighting_log_title">Sighting log</string>
+    <string name="add_sighting">Add sighting</string>
+    <string name="sighting_dialog_title">New sighting</string>
+    <string name="hint_sighting_note">What did you see? (e.g. napping in the sun)</string>
+    <string name="dialog_add">Add</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="sighting_default_note">Spotted</string>
+    <string name="sighting_empty">No sightings yet.\nWhere did you see this cat today?</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="sighting_location_format">Place: %1$s</string>
+    <string name="sighting_deleted">Sighting deleted</string>
+    <string name="sighting_added">Sighting added</string>
+    <string name="delete_sighting_desc">Delete sighting</string>
 
-    <!-- Arka plan işleri ve bildirim -->
-    <string name="channel_name">Mama hatırlatmaları</string>
-    <string name="channel_description">Bugün henüz doyurulmayan kediler için günlük hatırlatma</string>
-    <string name="reminder_title">Mama saati!</string>
-    <string name="reminder_text">Bugün henüz doyurulmayan kedi sayısı: %1$d</string>
-    <string name="reminder_all_fed">Bugün bütün kediler doyurulmuş, teşekkürler!</string>
-    <string name="debug_work_title">Arka plan işleri (test)</string>
-    <string name="debug_run_reminder">Mama hatırlatmasını şimdi çalıştır</string>
-    <string name="debug_run_reset">Günlük sıfırlamayı şimdi çalıştır</string>
-    <string name="debug_work_started">İş çalıştırıldı</string>
+    <!-- Background work and notification -->
+    <string name="channel_name">Feeding reminders</string>
+    <string name="channel_description">Daily reminder for cats that have not been fed yet today</string>
+    <string name="reminder_title">Feeding time!</string>
+    <string name="reminder_text">Cats not fed yet today: %1$d</string>
+    <string name="reminder_all_fed">All cats have been fed today, thank you!</string>
+    <string name="debug_work_title">Background jobs (test)</string>
+    <string name="debug_run_reminder">Run feeding reminder now</string>
+    <string name="debug_run_reset">Run daily reset now</string>
+    <string name="debug_work_started">Job started</string>
 
-    <!-- Bakım rehberi -->
-    <string name="guide_loading">Rehber yükleniyor…</string>
-    <string name="guide_error">Rehber yüklenemedi. İnternet bağlantını kontrol et.</string>
-    <string name="guide_retry">Tekrar dene</string>
+    <!-- Care guide -->
+    <string name="guide_loading">Loading guide…</string>
+    <string name="guide_error">Could not load the guide. Check your internet connection.</string>
+    <string name="guide_retry">Try again</string>
+
+    <!-- Seed data (added on first launch) -->
+    <string name="seed_pamuk_temperament">sleepy, loves being petted</string>
+    <string name="seed_pamuk_color">White</string>
+    <string name="seed_tekir_temperament">playful, curious</string>
+    <string name="seed_tekir_color">Gray tabby</string>
+    <string name="seed_karamel_temperament">calm, friendly to people</string>
+    <string name="seed_karamel_color">Ginger</string>
+    <string name="seed_zeytin_temperament">shy, knows feeding time</string>
+    <string name="seed_zeytin_color">Black</string>
+    <string name="seed_loc_library">In front of the library</string>
+    <string name="seed_loc_dining">Dining hall entrance</string>
+    <string name="seed_loc_engineering">Engineering building</string>
+    <string name="seed_loc_dorm">Dorm garden</string>
+    <string name="seed_loc_rectorate">Rectorate garden</string>
+    <string name="seed_loc_cafe">Cafeteria</string>
+    <string name="seed_note_pamuk_bench">Sleeping on a sunny bench</string>
+    <string name="seed_note_tekir_ball">Chasing a ball during lunch break</string>
+    <string name="seed_note_pamuk_grass">Lying on the grass in the garden</string>
+    <string name="seed_note_tekir_food">Got food from students</string>
 </resources>
