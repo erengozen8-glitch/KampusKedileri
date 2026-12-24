@@ -2,7 +2,12 @@ package com.ctis487.kampuskedileri.network
 
 import com.squareup.moshi.JsonClass
 
+//Moshi'ye çeviri rehberini
+// uygulama derlenirken önceden hazırlatıyoruz ki (code generation)
+// uygulama telefonda çalışırken daha hızlı ve hatasız çeviri yapsın
 @JsonClass(generateAdapter = true)
+
+//GUIDE ICIN
 data class CareGuideItem (
     val id:Int,
     val title:String,
