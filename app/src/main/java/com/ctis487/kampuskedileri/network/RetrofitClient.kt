@@ -4,6 +4,8 @@ import com.squareup.moshi.Moshi
 import retrofit2.Retrofit
 import retrofit2.converter.moshi.MoshiConverterFactory
 
+// ÖZET: Retrofit = Kurye (veriyi internetten getirir), Moshi = Çevirmen (gelen JSON metnini CareGuideItem objesine çevirir).
+// Bu ikisi birlikte olunca Nehir'in ekranı (CareGuideFragment / CareGuideAdapter) veriyi direkt kartlarda gösterebiliyor.
 
 
 //object (Singleton):
