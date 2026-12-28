@@ -2,6 +2,8 @@ package com.ctis487.kampuskedileri.network
 
 import retrofit2.http.GET
 
+
+
 interface CareGuideApi {
     
 //Kuryeye (Retrofit) Git şu adresten care_guide.json dosyasını getir dediğimiz istek
