@@ -4,25 +4,23 @@ import com.squareup.moshi.Moshi
 import retrofit2.Retrofit
 import retrofit2.converter.moshi.MoshiConverterFactory
 
-// ÖZET: Retrofit = Kurye (veriyi internetten getirir), Moshi = Çevirmen (gelen JSON metnini CareGuideItem objesine çevirir).
+////Kurye (retrofit) ve çevirmeni (moshi) birleştirip yöneten tek merkez.
 // Bu ikisi birlikte olunca Nehir'in ekranı (CareGuideFragment / CareGuideAdapter) veriyi direkt kartlarda gösterebiliyor.
 
 
 //object (Singleton):
-// Her istekte yeni bir Retrofit nesnesi oluşturmak bellek
-// ve performans israfı olacağı için
-// uygulama boyunca tek bir merkez (instance) üzerinden
-// tüm istekler atılıyor.
+// Her istekte yeni bir Retrofit nesnesi oluşturmak yerine uygulama boyunca tek bir örnek üzerinden çalıştırıyoruz
+
 
 
 object RetrofitClient {
 
-    //Şifre/token yok: GitHub reposu herkese açık (public)
+//Şifre/token yok: GitHub reposu herkese açık (public)
 // olduğu için BASE_URL doğrudan o raw JSON bağlantısına gidiyor
-// ve ekstra bir kimlik doğrulama gerekmiyor.
+// ve ekstra bir kimlik doğrulama gerekmiyor
     private const val BASE_URL = "https://raw.githubusercontent.com/erengozen8-glitch/KampusKedileri/main/"
 
-    // Çevirmen (Moshi) nesnesi
+    // Çevirmen (Moshi) 
     private val moshi = Moshi.Builder()
         .build()
 
