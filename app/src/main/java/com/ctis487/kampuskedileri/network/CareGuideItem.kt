@@ -7,7 +7,7 @@ import com.squareup.moshi.JsonClass
 // uygulama telefonda çalışırken daha hızlı ve hatasız çeviri yapsın
 @JsonClass(generateAdapter = true)
 
-//GUIDE ICIN
+//GUIDE ICIN gelen verinin kalıbı 
 data class CareGuideItem (
     val id:Int,
     val title:String,
